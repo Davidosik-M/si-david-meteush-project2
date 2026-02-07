@@ -1,0 +1,10 @@
+:root {
+    --bg-dark: #000000;
+    --bg-grey: #282525;
+    --nav-width: 90px;
+    --icon-width: 2rem;
+    --main-font: 'Inter', sans-serif;
+    --secondary-font: 'Google Sans', sans-serif;
+}
+
+

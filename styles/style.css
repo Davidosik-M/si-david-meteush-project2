@@ -1,0 +1,15 @@
+@import url('variables.css');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    font-family: var(--main-font);
+    background-color: #f8f8f8; 
+    min-height: 100vh;
+    padding-left: calc(var(--nav-width) + 30px); 
+}

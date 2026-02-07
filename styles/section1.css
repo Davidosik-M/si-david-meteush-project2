@@ -1,0 +1,171 @@
+@import url('variables.css');
+
+.percent-statistick {
+    display: flex;
+    gap: 20px;
+    height: 350px;
+    font-family: 'Inter', sans-serif;
+}
+
+.calculated-results {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 280px;         
+}
+
+.result {
+    background: white;
+    border: 2px solid rgb(229, 227, 227);
+    border-radius: 30px;
+    padding: 25px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.result .click {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.result .click img {
+    width: 18px;
+    height: 18px;
+    filter: brightness(0); 
+    opacity: 1; 
+}
+
+.result .click button {
+    background: #f5f5f5;
+    border: 1px solid #eee;
+    border-radius: 12px; 
+    padding: 6px 12px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #1a1a1a;
+}
+
+.click > button:hover {
+    border: 1px solid black;
+    transition: 0.2s;
+}
+
+.result .click span {
+    color: #000000;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.result > span {
+    font-size: 2.8rem;
+    font-weight: 600; 
+    color: #1a1a1a;
+    letter-spacing: -1px;
+}
+
+.new-episode {
+    flex: 1;
+    background-color: #b5add3; 
+    background-image: url('../assets/black_women.png'); 
+    background-repeat: no-repeat;
+    background-position: right bottom; 
+    background-size: contain; 
+    
+    border-radius: 40px;
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.episode-content {
+    max-width: 55%; 
+    z-index: 2;
+}
+
+.episode-content h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    color: #1a1a1a;
+    font-family: 'Google Sans', sans-serif; 
+    line-height: 1.1;
+    font-weight: 500;
+}
+
+.episode-content span {
+    color: #7a7a7a;
+    display: block;
+    margin-bottom: 30px;
+    font-size: 0.9rem;
+}
+
+.episode-content button {
+    background: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+}
+
+.episode-content button:hover {
+    scale: 1.1;
+    transition: 0.3s;
+}
+
+.episode-content button:active {
+    scale: 0.9;
+    transition: 0.3s;
+}
+
+
+@media (max-width: 1124px) {
+    .percent-statistick {
+        flex-direction: column; 
+        height: auto; 
+    }
+
+    .calculated-results {
+        flex-direction: row; 
+        width: 100%;       
+    }
+
+    .result {
+        flex: 1;           
+    }
+}
+
+@media (max-width: 482px) {
+    .percent-statistick {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .calculated-results {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .new-episode {
+        padding: 30px;
+        background-position: center bottom; 
+    }
+
+    .episode-content {
+        max-width: 100%; 
+        text-align: center; 
+    }
+}

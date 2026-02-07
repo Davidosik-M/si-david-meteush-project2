@@ -4,50 +4,81 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/nav.css">
+    <link rel="stylesheet" href="styles/section1.css">
+    <link rel="stylesheet" href="styles/section2.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
     <nav>
         <div id="logo">
-            <img src="" alt="">
+            <img src="assets/polymer_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="Logo">
         </div>
-        <div id="selected"></div>
+        <div id="selected"> 
+            <img src="assets/home_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="Home">
+        </div>
         <div class="menu">
-            <ul>
-                <li></li>
-                <li></li>
-                <li></li>
+            <ul class="list">
+                <li>
+                    <a href="#">
+                    <img src="assets/chat_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="Chat">
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                    <img src="assets/library_add_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="Library">
+                    </a>
+                <li>
+                    <a href="#">
+                    <img src="assets/groups_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="Comunity">
+                    </a>
+                </li>
             </ul>
-            <div class="more"></div>
+            <div class="more">
+                <a href="#">
+                    <img src="assets/settings_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="Settings">
+                </a>
+            </div>
         </div>
     </nav>
-    <div class="head">
-        <header>
-           <div class="search">
-            <img src="" alt="">
-            <input type="text">
-           </div>
-           <button class="notifications">
-            <img src="" alt="">
-           </button>
-           <div class="profile">
-            <button>
-                <span class="dots"></span>
-            </button>
-            <button>
-                <span class="profile-picture"></span>
-            </button>
-           </div>
-        </header>
-    </div>
     <main>
+        <header>
+            <div class="search-container">
+                    <img src="assets/search_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="search" class="search-icon">
+                    <input type="text" placeholder="Search" class="search-input"/>
+            </div>
+   
+            <div class="header-right">
+                <button class="notifications">
+                        <img src="assets/notifications_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="notifications">
+                </button>
+                <div class="profile-group">
+                        <button class="dots-menu">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                        <div class="profile-avatar">
+                            <span>MN</span>
+                        </div>
+                </div>  
+            </div>
+        </header>
         <section class="percent-statistick">
             <div class="calculated-results">
                 <div class="result">
                     <div class="click">
                         <button>
                             <span>+16%</span>
-                            <img src="" alt="">
-                        </button>
+                            <img src="assets/place_item_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="Downloads">
+                        </button> 
                         <span>Downloads</span>
                     </div>
                     <span>188,611</span>
@@ -56,7 +87,7 @@
                     <div class="click">
                         <button>
                             <span>+8%</span>
-                            <img src="" alt="">
+                            <img src="assets/mic_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="Microphone">
                         </button>
                         <span>Live Orders</span>
                     </div>
@@ -65,82 +96,120 @@
             </div>
             <div class="new-episode">
                 <div class="episode-content">
-                    <h1></h1>
-                    <span></span>
+                    <h1>Episode for Jun
+                        05, 2026
+                    </h1>
+                    <span>Published May 17, 2026, by Molly</span>
                     <button>Check it</button>
                 </div>
             </div>
         </section>
-        <section >
+        <section class="chart-section">
             <div class="chart-contaner">
                 <h2>Top Performing Podcast</h2>
-                <ul class="chart">
-                    <li class="column">
+                <div class="chart-wrapper">
+                    <div class="y-axis">
                         <span>200</span>
                         <span>150</span>
                         <span>100</span>
                         <span>50</span>
                         <span>0</span>
-                    </li>
-                    <li class="column">
-                        <div class="stoic-up"></div>
-                        <div class="stoic-mid"></div>
-                        <div class="stoic-down"></div>
-                        <span>Stoic</span>
-                    </li>
-                    <li class="column">
-                        <div class="weekly-show-up"></div>
-                        <div class="weekly-show-mid"></div>
-                        <div class="weekly-show-down"></div>
-                        <span>Weekly Show</span>
-                    </li>
-                    <li class="column">
-                        <div class="stereo-pro-up"></div>
-                        <div class="stereo-pro-up"></div>
-                        <div class="stereo-pro-up"></div>
-                        <span>Stereo Pro</span>
-                    </li>
-                    <li class="column">
-                        <div></div>
-                        <div></div>
-                        <span>Run Podcast</span>
-                    </li>
-                    <li class="column">
-                        <div></div>
-                        <div></div>
-                        <span>Morning Brew</span>
-                    </li>
-                </ul>
+                    </div>
+
+                    <ul class="chart">
+                        <li class="column">
+                            <div class="bar-container">
+                                <div class="bar stoic-top"></div>
+                                <div class="bar stoic-bottom"></div>
+                                <div class="tooltip">
+                                    Downloads<br><strong>238</strong>
+                                </div>
+                            </div>
+                            <span>Stoic</span>
+                        </li>
+
+                        <li class="column">
+                            <div class="bar-container">
+                                <div class="bar weekly-top"></div>
+                                <div class="bar weekly-bottom"></div>
+                                <div class="tooltip">
+                                    Downloads<br><strong>162</strong>
+                                </div>
+                            </div>
+                            <span>Weekly Show</span>
+                        </li>
+
+                        <li class="column">
+                            <div class="bar-container">
+                                <div class="bar stereo-top"></div>
+                                <div class="bar stereo-bottom"></div>
+                                <div class="tooltip">
+                                    Downloads<br><strong>143</strong>
+                                 </div>
+                            </div>
+                            <span>Stereo Pro</span>
+                        </li>
+
+                        <li class="column">
+                            <div class="bar-container">
+                                <div class="bar run-top"></div>
+                                <div class="bar run-bottom"></div>
+                                <div class="tooltip">
+                                    Downloads<br><strong>118</strong>
+                                 </div>
+                            </div>
+                            <span>Run Podcast</span>
+                        </li>
+                        
+                        <li class="column">
+                            <div class="bar-container">
+                                <div class="bar brew-top"></div>
+                                <div class="bar brew-bottom"></div>
+                                <div class="tooltip">
+                                    Downloads<br><strong>85</strong>
+                                 </div>
+                            </div>
+                            <span>Morning Brew</span>
+                        </li>
+                    </ul>
+                </div>
+
             </div>
             <div class="top-list">
                 <div class="check-top">
-                    <button class="podcasters">Top Podcasters</button>
+                    <button class="podcasters active">Top Podcasters</button>
                     <button class="episodes">Top Episodes</button>
                 </div>
-                <ul>
+                <ul class="podcaster-list">
                     <li class="podcaster-profil">
-                        <img src="" alt="">
-                        <div class="podcaster-information">
-                            <span>Earth Tones</span>
-                            <span>Wade Warren</span>
+                        <div class="avatar-wrapper">
+                            <img src="assets/Screenshot 2026-02-07 at 12.15.55 AM.png" alt="Tom Hank">
                         </div>
-                        <span>2d</span>
+                        <div class="podcaster-information">
+                            <span class="podcast-name">Earth Tones</span>
+                            <span class="author-name">Tom Hank</span>
+                        </div>
+                        <span class="time-ago">2d ago</span>
                     </li>
                     <li class="podcaster-profil">
-                        <img src="" alt="">
-                        <div class="podcaster-information">
-                            <span>Around the World</span>
-                            <span>Guy Hawkins</span>
+                        <div class="avatar-wrapper">
+                            <img src="assets/Screenshot 2026-02-07 at 12.14.30 AM.png" alt="Leonardo Dicaprio">
                         </div>
-                        <span>2d</span>
+                        <div class="podcaster-information">
+                            <span class="podcast-name">Around the World</span>
+                            <span class="author-name">Leonardo Dicaprio</span>
+                        </div>
+                        <span class="time-ago">3d ago</span>
                     </li>
                     <li class="podcaster-profil">
-                        <img src="" alt="">
-                        <div class="podcaster-information">
-                            <span>World of Kids</span>
-                            <span>Adam Thorne</span>
+                        <div class="avatar-wrapper">
+                            <img src="assets/Screenshot 2026-02-07 at 12.13.26 AM.png" alt="Brad Pitt">
                         </div>
-                        <span>2d</span>
+                        <div class="podcaster-information">
+                            <span class="podcast-name">World of Kids</span>
+                            <span class="author-name">Brad Pitt</span>
+                        </div>
+                        <span class="time-ago">7d ago</span>
                     </li>
                 </ul>
             </div>

@@ -1,0 +1,273 @@
+@import url('variables.css');
+
+.chart-section {
+    display: flex;
+    gap: 20px;
+    flex: 1;
+}
+
+.chart-contaner {
+    flex: 2;
+    background: white;
+    border-radius: 40px;
+    padding: 35px;
+}
+
+.chart-wrapper {
+    display: grid;
+    grid-template-columns: 50px 1fr;
+    height: 260px;
+    margin-top: 30px;
+}
+
+
+.y-axis {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #cfcfcf;
+    font-size: 1 rem;
+    padding-bottom: 30px;
+}
+
+
+.chart {
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    list-style: none;
+    height: 100%;
+}
+
+
+.column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 60px;
+    gap: 15px;
+    justify-content: flex-end;
+}
+
+.bar-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 8px;
+    height: calc(100% - 30px);
+}
+
+.bar {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.stoic-top { background: #e0d7ff; height: 130px; }
+.stoic-bottom { background: #8166e5; height: 220px; }
+
+.weekly-top { background: #d7eff6; height: 100px; }
+.weekly-bottom { background: #0076a3; height: 170px; }
+
+.stereo-top { background: #f9d8e8; height: 80px; }
+.stereo-bottom { background: #ff56b1; height: 145px; }
+
+.run-top { background: #ffebd8; height: 65px; }
+.run-bottom { background: #ff5a1f; height: 120px; }
+
+.brew-top { background: #fff4d1; height: 50px; }
+.brew-bottom { background: #ffc107; height: 80px; }
+
+
+.column span {
+    font-size: 1rem;
+    color: #aaa;
+    white-space: nowrap;
+}
+
+.tooltip {
+    position: absolute;
+    top: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: black;
+    color: white;
+    padding: 10px;
+    border-radius: 12px;
+    font-size: 0.7rem;
+    text-align: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.25s ease;
+}
+
+.bar-container:hover .tooltip {
+    opacity: 1;
+}
+
+
+.top-list {
+    flex: 1;
+    background: white;
+    border-radius: 40px;
+    padding: 30px;
+}
+
+.check-top {
+    display: flex;
+    background: #f5f5f5;
+    border-radius: 20px;
+    padding: 5px;
+    margin-bottom: 30px;
+}
+
+.check-top button {
+    flex: 1;
+    border: none;
+    padding: 10px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    background: transparent;
+    color: #aaa;
+}
+
+.episodes {
+    color: #000000;
+}
+
+.check-top button.active {
+    background: #1a1a1a;
+    color: white;
+}
+
+.podcaster-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.podcaster-profil {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    list-style: none;
+}
+
+.avatar-placeholder {
+    width: 50px;
+    height: 50px;
+    background: #eee;
+    border-radius: 15px;
+}
+
+.avatar-wrapper {
+    width: 95px;
+    height: 95px;
+    border-radius: 50%; 
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.avatar-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.podcaster-information {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.podcaster-information {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.podcast-name {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: #1a1a1a;
+}
+
+.author-name {
+    font-size: 0.8rem;
+    color: #999;
+}
+
+.time-ago {
+    font-size: 0.8rem;
+    color: #000000;
+    font-weight: 500;
+    font-weight: bold;
+}
+
+
+@media (max-width: 1124px) {
+    .chart-section {
+        flex-direction: column; 
+        height: auto;
+    }
+
+    .chart-contaner, .top-list {
+        width: 100%; 
+    }
+
+    .stoic-top { height: 80px; }
+    .stoic-bottom { height: 140px; }
+
+    .weekly-top { height: 65px; }
+    .weekly-bottom { height: 115px; }
+
+    .stereo-top { height: 55px; }
+    .stereo-bottom { height: 100px; }
+
+    .run-top { height: 40px; }
+    .run-bottom { height: 80px; }
+
+    .brew-top { height: 30px; }
+    .brew-bottom { height: 65px; }
+}
+
+@media (max-width: 678px) {
+    .chart-wrapper {
+        grid-template-columns: 35px 1fr; 
+        height: 200px; 
+    }
+
+    .column {
+        width: 45px; 
+    }
+
+    .stoic-top { height: 60px; }
+    .stoic-bottom { height: 120px; }
+
+    .weekly-top { height: 45px; }
+    .weekly-bottom { height: 95px; }
+
+    .stereo-top { height: 35px; }
+    .stereo-bottom { height: 80px; }
+
+    .run-top { height: 30px; }
+    .run-bottom { height: 65px; }
+
+    .brew-top { height: 20px; }
+    .brew-bottom { height: 45px; }
+
+    .column span {
+        font-size: 0.7rem; 
+    }
+
+    .avatar-wrapper {
+        width: 60px;
+        height: 60px;
+    }
+}
